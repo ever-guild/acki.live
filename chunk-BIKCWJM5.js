@@ -1,0 +1,1 @@
+import{b as a}from"./chunk-UQYNP7T6.js";import"./chunk-U6B6FMIO.js";import"./chunk-IDYET7WZ.js";import"./chunk-H4QDCTQR.js";import"./chunk-IWZKUSOP.js";import"./chunk-IFGU66OU.js";export{a as AddressAvatarComponent};

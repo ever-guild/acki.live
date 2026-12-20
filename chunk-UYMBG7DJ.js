@@ -1,1 +1,0 @@
-import{f as o}from"./chunk-QFB5Z7XO.js";import"./chunk-MORLG6DB.js";import"./chunk-U3HAOJZK.js";import"./chunk-H4QDCTQR.js";import"./chunk-IWZKUSOP.js";import"./chunk-IFGU66OU.js";function c(t,a,r){return t.get(o).walletConnectTransport(r.method,r.search,r.body,a,r.path)}export{c as walletTransport};
