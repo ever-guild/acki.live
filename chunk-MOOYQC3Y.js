@@ -1,0 +1,1 @@
+function c(a){if(!a)return"";let r=a.trim(),t=r.match(/^(-?\d*):/),e="",n=r;if(t){let i=t[1]??"";e=`${i===""||i==="-"?"0":String(Number(i))}:`,n=r.substring(t[0].length)}return n.length<=12?`${e}${n}`:`${e}${n.substring(0,6)}...${n.substring(n.length-6)}`}export{c as a};

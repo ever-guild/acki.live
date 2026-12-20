@@ -1,0 +1,1 @@
+var a=[{tab:"games",path:"/games",icon:"gamepad-2",labelKey:"navbar.games"},{tab:"tools",path:"/tools",icon:"wrench",labelKey:"navbar.tools"},{tab:"wallets",path:"/wallets",icon:"wallet",labelKey:"navbar.wallets"}];export{a};

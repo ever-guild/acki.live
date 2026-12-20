@@ -1,0 +1,38 @@
+# acki.live
+
+> acki.live is a public blockchain explorer for Acki Nacki. Find accounts, blocks, transactions and messages, check network activity and inspect NACKL emission.
+
+Use the [full guide](https://acki.live/llms-full.txt) for record links, data sources, coverage and interpretation. Cite the network, full record ID and observation time for live results.
+
+## Explorer
+
+- [Home and search](https://acki.live/) — Look up an account by name or address, or find a block, transaction or message by hash.
+- [Accounts](https://acki.live/accounts) — Search Mainnet accounts, filter by contract type and compare balances at the displayed block.
+- [Blocks](https://acki.live/blocks) — Browse recent blocks and open a block to see its transactions.
+- [Transactions](https://acki.live/transactions) — Inspect transaction status and follow links to accounts and messages.
+- [Messages](https://acki.live/messages) — Find internal and external messages and their source or destination.
+
+## Network
+
+- [Statistics](https://acki.live/statistics) — Check transactions per second, block height, average block time and transactions per block.
+- [System contracts](https://acki.live/contracts) — Find system contract addresses and open their account records.
+- [Validation](https://acki.live/validation) — Inspect Block Keepers, Block Managers, Mobile Verifiers and node upgrades.
+- [NACKL emission](https://acki.live/emission) — Compare the emission schedule, supply projections, circulating supply and accumulator reserves.
+- [Network history](https://acki.live/history) — Compare Mainnet activity, value flows and mining by UTC day. Check coverage before comparing totals.
+
+## Project and ecosystem
+
+- [Tools](https://acki.live/tools) — Browse developer resources, mining tools, analytics and community services.
+- [Wallets](https://acki.live/wallets) — Compare supported platforms and wallet features.
+- [Contributing](https://acki.live/contributing) — Learn how to contribute to the open-source explorer.
+- [Source repository](https://github.com/ever-guild/dev.acki.live)
+- [GraphQL API reference](https://github.com/ever-guild/dev.acki.live/blob/develop/docs/specs/graphql.md)
+
+## On-chain records
+
+- Block — `https://acki.live/blocks/{block-hash}`
+- Transaction — `https://acki.live/transactions/{transaction-hash}`
+- Message — `https://acki.live/messages/{message-hash}`
+- Public account — `https://acki.live/accounts/{account-address}`
+
+Keep Mainnet and Shellnet test results separate. A missing record can reflect limited index coverage. Money Trace samples, private wallet settings, saved analyses and watchlists are unsuitable as evidence of on-chain activity.

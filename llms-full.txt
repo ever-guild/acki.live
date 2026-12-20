@@ -1,0 +1,104 @@
+# acki.live agent guide
+
+> acki.live is a public blockchain explorer for Acki Nacki. Use it to verify individual records, check activity on the selected network and understand how NACKL supply changes.
+
+## How to cite an explorer record
+
+Start at [acki.live](https://acki.live/). Search by account address, account name or record hash. Open the matching record and copy its full URL. A search result can match more than one type of record.
+
+- A [block](https://acki.live/blocks) lists its transactions. Link to `https://acki.live/blocks/{block-hash}`.
+- A [transaction](https://acki.live/transactions) shows execution status and related messages. Link to `https://acki.live/transactions/{transaction-hash}`.
+- A [message](https://acki.live/messages) shows the available source and destination. Link to `https://acki.live/messages/{message-hash}`.
+- A public account shows balances, transactions and contract details. Link to `https://acki.live/accounts/{account-address}` using the complete address from the explorer.
+
+Replace the placeholders with real identifiers. Keep any application or workchain prefix in an account address. A shortened label may match multiple accounts. An account name can change.
+
+Mainnet is the default production network. Shellnet is a test network. Check the network label on the page because a browser can remember an earlier selection. To specify the network on a record URL, append `?network=mainnet` or `?network=shellnet`. Keep records from different networks separate.
+
+For a reproducible answer, cite the network and record link. For a changing value, also give the unit and the block, observation time or UTC date range shown on the page. A failed request or a gap in an index leaves the result unknown.
+
+## Accounts and activity
+
+The [Mainnet account list](https://acki.live/accounts) supports address and name search, contract type filters and balance sorting. The list comes from the [account state API](https://github.com/ever-guild/dev.acki.live/blob/develop/server/state-api/README.md). Its displayed block is the last block applied to the account snapshot. Newer transfers may appear in the transaction feed first.
+
+Open a public account to inspect its token balances and activity. In Transactions, check the selected asset, direction, filters, date range and any coverage warning. Contract shows the available code and data. A balance snapshot and a list of transfers answer different questions.
+
+On Mainnet, Counterparties groups activity by the other account. Connections shows recorded relationships and their dates. Follow a counterparty back to Transactions to verify individual transfers. A connection alone cannot establish that two accounts have the same owner.
+
+## Network measurements
+
+- [Statistics](https://acki.live/statistics) shows transactions per second, block height, average block time and average transactions per block. Check the update indicator when reporting a live value.
+- [System contracts](https://acki.live/contracts) groups network contracts by purpose. Open a linked account to inspect its state and activity.
+- [Validation](https://acki.live/validation) describes Block Keepers, Block Managers and Mobile Verifiers. It includes a node roster, upgrade information and geographic distribution.
+- [NACKL emission](https://acki.live/emission) shows the emission schedule, allocations, supply curve and milestones. Supply projections use a formula. Accumulator reserves come from contract data. Quote the displayed rate unit carefully, as the page can show a rate per NACKL or per million NACKL.
+
+## Historical data
+
+[Network history](https://acki.live/history) charts daily Mainnet activity, value flows and mining. The summary uses the latest complete UTC day with data. Check the interval and partial-day marks before comparing transaction counts, active accounts or new accounts. A missing day is not a zero.
+
+The [history API](https://github.com/ever-guild/dev.acki.live/blob/develop/server/history-api/README.md) supplies these daily series and historical account activity. An account can fall back to recent node transactions when history is unavailable. Use the source and coverage information shown for that view.
+
+## Analytics and personal data
+
+Money Trace can display sample transfers. Check the data label before citing a graph. For a live trace, keep each asset separate and report the time window and how many hops were examined. Verify an observed transfer against its source record. A path through several accounts does not establish common ownership.
+
+A connected wallet opens the owner's profile controls. Saved analyses and watchlists belong to the current browser. These personal views are not public references. Use a public record URL for evidence. Never include wallet approval links, session data or private notes in a citation.
+
+## Ecosystem directory
+
+The directory includes Acki Nacki products and independent community projects. Each entry links to an explorer detail page. Check the developer's site for current availability. A listing does not imply endorsement.
+
+### [Tools](https://acki.live/tools)
+
+- [DEX.DO](https://acki.live/tools/dex-do) — On-chain marketplace for AI model inference capacity on Acki Nacki.
+- [AckiScan Live](https://acki.live/tools/ackiscan-live) — Blockchain explorer - real-time block, transaction, and account analytics for Acki Nacki
+- [BeeScan](https://acki.live/tools/beescan) — Independent analytics - community-driven network monitoring and chain metrics dashboard
+- [Bee Engine](https://acki.live/tools/bee-engine) — Embeddable WASM mining engine - browser-based block production, lightweight and cross-platform
+- [AckiNax](https://acki.live/tools/ackinax) — Node-as-a-Service - deploy and manage Acki Nacki validator nodes with one click
+- [Reward Calculator](https://acki.live/tools/reward-calculator) — Staking and block rewards estimator - calculate expected NACKL and SHELL yields by stake size
+- [Security Simulator](https://acki.live/tools/simulator) — Interactive simulator for exploring Acki Nacki security and consensus concepts.
+- [GOSH](https://acki.live/tools/gosh) — Decentralized git + DAO platform - on-chain repositories, governance, and supply-chain security
+- [Cloud Miner](https://acki.live/tools/cloud-miner) — Telegram bot for cloud-based NACKL mining.
+- [Apps Hub](https://acki.live/tools/apps-hub) — Telegram hub for discovering games, apps, and tools from the Acki Nacki ecosystem.
+- [CappAckiMiner](https://acki.live/tools/cappackiminer) — Bee Engine mining app with Windows and Android builds and a multi-wallet interface.
+- [Dastic](https://acki.live/tools/dastic) — Independent open-source desktop miner for Acki Nacki with multi-wallet support.
+- [Core Miner](https://acki.live/tools/core-miner) — Windows desktop miner built on Bee Engine; the published release is marked beta.
+- [NACKL Miner](https://acki.live/tools/nackl-miner) — Personal Bee Engine mining client for Acki Nacki.
+- [AckiMeme](https://acki.live/tools/ackimeme) — Memecoin launchpad on Acki Nacki with a fair-launch bonding-curve flow.
+- [Anwave Space](https://acki.live/tools/anwave-space) — Multi-network P2P settlement for NACKL, SHELL, and USDC.
+- [Popit Music](https://acki.live/tools/popit-music) — AI music creation and discovery app for making and sharing tracks.
+- [PopitCharts.Live](https://acki.live/tools/popit-charts) — Independent charts and discovery site for tracks published on Popit Music.
+- [GOSH AI](https://acki.live/tools/gosh-ai) — AI model access and inference services powered by GOSH infrastructure.
+- [ACKI.PRO](https://acki.live/tools/acki-pro) — Community directory and read-only API for exploring Acki Nacki apps and network data.
+- [Tokenomics](https://acki.live/tools/tokenomics) — Official reference for Acki Nacki tokenomics and emission design.
+- [Developer Portal](https://acki.live/tools/developer-portal) — Official developer documentation for building on Acki Nacki, including SDK and Bee Engine guides.
+- [Node Dashboard](https://acki.live/tools/node-dashboard) — Dashboard for viewing block-keeper licenses, delegated licenses, and node-provider statistics.
+- [AVM SDK](https://acki.live/tools/avm-sdk) — Developer SDK for building applications for the Acki Virtual Machine.
+- [Acki Nacki Bridge CLI](https://acki.live/tools/bridge-cli) — CLI for testing bridge deposits and withdrawals between Shellnet and Sepolia testnets.
+- [DEX.DO CLI](https://acki.live/tools/dexdo-cli) — Command-line tools for managing AI inference offers and deals on DEX.DO.
+- [BeeKeeper](https://acki.live/tools/beekeeper) — Telegram bot for Acki Nacki network status, validator monitoring, and alerts.
+- [Vitacki](https://acki.live/tools/vitacki) — Community Telegram bot offering background NACKL mining.
+- [Acki Nacki Radar](https://acki.live/tools/acki-nacki-radar-bot) — Telegram bot for wallet insights, NACKL balances, and mining monitoring.
+- [Acki Center](https://acki.live/tools/acki-center) — Access hub with open Miner management and a metered Block Manager API.
+- [Mainnet GraphQL Explorer](https://acki.live/tools/mainnet-graphql-explorer) — Interactive GraphiQL interface for querying Acki Nacki mainnet data.
+
+### [Wallets](https://acki.live/wallets)
+
+- [Acki Nacki Wallet](https://acki.live/wallets/acki-nacki-wallet) — Official non-custodial wallet — ZK Login authentication, multisig support, social recovery, NACKL & SHELL token management
+- [Acki Wallet](https://acki.live/wallets/acki-wallet-beta) — Beta Android self-custody wallet for sending and receiving NACKL, USDC, and SHELL.
+
+## Public GraphQL data
+
+The [GraphQL reference](https://github.com/ever-guild/dev.acki.live/blob/develop/docs/specs/graphql.md) documents queries for blocks, transactions, messages and account state. The explorer sends GraphQL requests with `Content-Type: text/plain`.
+
+- [Mainnet](https://mainnet.ackinacki.org/graphql) is the primary network endpoint. Check it for records outside the recent Block Manager window.
+- [Block Manager](https://api.acki.live/graphql) retains about 24 hours of history. [The archive alias](https://archive.acki.live/graphql) accesses the same service and has the same retention limit.
+- [Shellnet](https://shellnet.ackinacki.org/graphql) serves the separate test network.
+
+## Project and discovery
+
+- [Contributing](https://acki.live/contributing)
+- [Explorer source](https://github.com/ever-guild/dev.acki.live)
+- [Public sitemap](https://acki.live/sitemap.xml)
+- [Crawler policy](https://acki.live/robots.txt)
+- [Concise route index](https://acki.live/llms.txt)

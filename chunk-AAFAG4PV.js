@@ -1,0 +1,1 @@
+import{K as l,da as o}from"./chunk-IWZKUSOP.js";var a=(()=>{class t{constructor(){this.slot=o(null),this.profileName=o(null)}open(s,e=null){this.profileName.set(e),this.slot.set(s)}close(){this.slot.set(null)}static{this.\u0275fac=function(e){return new(e||t)}}static{this.\u0275prov=l({token:t,factory:t.\u0275fac,providedIn:"root"})}}return t})();export{a};

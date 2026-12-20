@@ -6,7 +6,7 @@
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()
-  Content-Security-Policy-Report-Only: default-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'unsafe-eval' 'unsafe-hashes' 'sha256-MhtPZXr7+LpJUY5qtMutB+qWfQtMaPccfe7QXtCcEYc=' 'sha256-BlNNtd2UiYHpppedE7UtwwfoWhicx03w+ia/ZdYLDWE=' 'sha256-GaTUS8J6Zl4hMc0nKQ9zmGfOHCW9gR0YddA+Tf/Tyes=' 'sha256-VM2mZqyEQZoLzoTrp5EigFvzQ0+f1wSeBuoOn95WHCg=' 'sha256-cqkGGYdjFwTPkiIpjOdwteRkZm2pCXMUxbXKzFpEaps=' 'sha256-kF+eZkTmjgDKba82SbWhzsyo8tvdmIKPesWe/JKQUJg=' 'sha256-lBANbkdt1qfYVUS/a4w3jzQHQlvpXa8dFSaemYi70HU=' 'sha256-rq6yZ/B4uixY/j2Vf3n9TD7u+2hS62eL/SKKH6MG4HQ=' 'sha256-tGNhFDmAFAJjOVF88NgiA6a+LkoC5RUeMMGkuqFxSeA=' https://telegram.org; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https://*.basemaps.cartocdn.com; connect-src 'self' https://mainnet.ackinacki.org https://shellnet.ackinacki.org https://api.acki.live https://archive.acki.live https://buy.acki.live https://acki.live; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self' https://web.telegram.org
+  Content-Security-Policy-Report-Only: default-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'unsafe-eval' 'unsafe-hashes' 'sha256-MhtPZXr7+LpJUY5qtMutB+qWfQtMaPccfe7QXtCcEYc=' 'sha256-1jazohwjaibiA6Dlm2NgFQfOOXhyPmwT6GYyTlFcbIU=' 'sha256-GOK4DDzsITpD8JHJL3vhtEKH6WeSJOCbFulqsfZe0sA=' 'sha256-MqXK/mfLY1bcgz2Tt/I0zzj70lO98IhnX0OePrCIfvY=' 'sha256-VM2mZqyEQZoLzoTrp5EigFvzQ0+f1wSeBuoOn95WHCg=' 'sha256-cqkGGYdjFwTPkiIpjOdwteRkZm2pCXMUxbXKzFpEaps=' 'sha256-f/8egJPDDOBT+PM97vQCuCQLLPhOGDVsKGbeXLLbTjU=' 'sha256-k79JoKfuYhwSgGMSLs35aAv1UmpYt81L4rINg2706h8=' 'sha256-o0zWqbmjGggb2AFsI9d1R3p7zGBKmrb0ebdwMwWBDR8=' 'sha256-uZscjR19pduQNJOCC2EvB/lHC3fPY5d0yg5swoiLnUI=' https://telegram.org; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https://*.basemaps.cartocdn.com https://avatars.acki.live; connect-src 'self' https://mainnet.ackinacki.org https://shellnet.ackinacki.org https://api.acki.live https://archive.acki.live https://buy.acki.live https://acki.live https://state.acki.live https://avatars.acki.live; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self' https://web.telegram.org
 
 /
   Cache-Control: public, no-transform, max-age=0, must-revalidate
@@ -102,6 +102,14 @@
   Cache-Control: public, no-transform, max-age=0, must-revalidate
   X-Frame-Options: SAMEORIGIN
 
+/history
+  Cache-Control: public, no-transform, max-age=0, must-revalidate
+  X-Frame-Options: SAMEORIGIN
+
+/history/*
+  Cache-Control: public, no-transform, max-age=0, must-revalidate
+  X-Frame-Options: SAMEORIGIN
+
 /contributing
   Cache-Control: public, no-transform, max-age=0, must-revalidate
   X-Frame-Options: SAMEORIGIN
@@ -110,11 +118,83 @@
   Cache-Control: public, no-transform, max-age=0, must-revalidate
   X-Frame-Options: SAMEORIGIN
 
+/accounts/accountDetails
+  Cache-Control: public, no-transform, max-age=0, must-revalidate
+  X-Frame-Options: SAMEORIGIN
+
+/accountDetails
+  Cache-Control: public, no-transform, max-age=0, must-revalidate
+  X-Frame-Options: SAMEORIGIN
+
+/blocks/blockDetails
+  Cache-Control: public, no-transform, max-age=0, must-revalidate
+  X-Frame-Options: SAMEORIGIN
+
+/blockDetails
+  Cache-Control: public, no-transform, max-age=0, must-revalidate
+  X-Frame-Options: SAMEORIGIN
+
+/transactions/transactionDetails
+  Cache-Control: public, no-transform, max-age=0, must-revalidate
+  X-Frame-Options: SAMEORIGIN
+
+/transactionDetails
+  Cache-Control: public, no-transform, max-age=0, must-revalidate
+  X-Frame-Options: SAMEORIGIN
+
+/messages/messageDetails
+  Cache-Control: public, no-transform, max-age=0, must-revalidate
+  X-Frame-Options: SAMEORIGIN
+
+/messageDetails
+  Cache-Control: public, no-transform, max-age=0, must-revalidate
+  X-Frame-Options: SAMEORIGIN
+
+/landing
+  Cache-Control: public, no-transform, max-age=0, must-revalidate
+  X-Frame-Options: SAMEORIGIN
+
+/invalid-link
+  Cache-Control: public, no-transform, max-age=0, must-revalidate
+  X-Frame-Options: SAMEORIGIN
+
+/accounts
+  Cache-Control: public, no-transform, max-age=0, must-revalidate
+  X-Frame-Options: SAMEORIGIN
+
 /accounts/*
   Cache-Control: public, no-transform, max-age=0, must-revalidate
   X-Frame-Options: SAMEORIGIN
 
 /watchlist
+  Cache-Control: public, no-transform, max-age=0, must-revalidate
+  X-Frame-Options: SAMEORIGIN
+
+/profile
+  Cache-Control: public, no-transform, max-age=0, must-revalidate
+  X-Frame-Options: SAMEORIGIN
+
+/profile/appearance
+  Cache-Control: public, no-transform, max-age=0, must-revalidate
+  X-Frame-Options: SAMEORIGIN
+
+/profile/history
+  Cache-Control: public, no-transform, max-age=0, must-revalidate
+  X-Frame-Options: SAMEORIGIN
+
+/analytics
+  Cache-Control: public, no-transform, max-age=0, must-revalidate
+  X-Frame-Options: SAMEORIGIN
+
+/analytics/saved
+  Cache-Control: public, no-transform, max-age=0, must-revalidate
+  X-Frame-Options: SAMEORIGIN
+
+/analytics/*
+  Cache-Control: public, no-transform, max-age=0, must-revalidate
+  X-Frame-Options: SAMEORIGIN
+
+/dashboard
   Cache-Control: public, no-transform, max-age=0, must-revalidate
   X-Frame-Options: SAMEORIGIN
 
@@ -151,7 +231,10 @@
 /styles-*
   Cache-Control: public, max-age=31556952, immutable
 
-/assets/icons/lucide-*
+/worker-*
+  Cache-Control: public, max-age=31556952, immutable
+
+/assets/icons/iconly-*
   Cache-Control: public, max-age=31556952, immutable
 
 /assets/worker.js
@@ -193,6 +276,9 @@
 /android-chrome-*
   Cache-Control: public, max-age=86400, must-revalidate
 
+/pwa-icon-*
+  Cache-Control: public, max-age=86400, must-revalidate
+
 /mstile-*
   Cache-Control: public, max-age=86400, must-revalidate
 
@@ -202,8 +288,20 @@
 /manifest.webmanifest
   Cache-Control: public, max-age=86400, must-revalidate
 
+/8ef3214613749978849553f887b5bb44691aa5de4093306d.txt
+  Cache-Control: public, max-age=86400, must-revalidate
+
 /robots.txt
   Cache-Control: public, max-age=86400, must-revalidate
 
 /sitemap.xml
+  Cache-Control: public, max-age=86400, must-revalidate
+
+/share/v1/*
+  Cache-Control: public, max-age=86400, must-revalidate
+
+/llms.txt
+  Cache-Control: public, max-age=86400, must-revalidate
+
+/llms-full.txt
   Cache-Control: public, max-age=86400, must-revalidate

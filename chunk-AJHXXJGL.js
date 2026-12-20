@@ -1,0 +1,1 @@
+import{d as r}from"./chunk-MORLG6DB.js";function s(o){return o.name&&o.contractName==="Mvmultifactor"?`/accounts/${o.name}`:`/accounts/${r(o.address)??o.address}`}function e(o){let t=o.getMonth(),n=o.getDate();return t===11&&n>=15||t===0&&n<=14}export{s as a,e as b};

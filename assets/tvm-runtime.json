@@ -1,0 +1,6 @@
+{
+  "coreVersion": "3.0.0",
+  "runtimeVersion": "3.0.6",
+  "workerSha256": "716a391a36f5c1a6cb84fde6a187eb43e0ece2b420d868fa391953f1774d6c2b",
+  "wasmSha256": "259c4d55ec89376d326e674356fd0124f954ca06a034ca23aa640553c2a5fc26"
+}

@@ -1,0 +1,1 @@
+import{i as n}from"./chunk-U3HAOJZK.js";function t(e,r=n.historyApi){return r!==""&&e.activeNetwork()==="mainnet"}function o(e,r=n.historyApi){return t(e,r)&&!e.preferencePending?.()}export{t as a,o as b};

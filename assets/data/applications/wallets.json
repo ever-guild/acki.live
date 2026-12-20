@@ -3,13 +3,26 @@
     "legacyId": "1",
     "id": "acki-nacki-wallet",
     "name": "Acki Nacki Wallet",
-    "icon": "assets/logos/shared/acki-nacki-smile-square.png",
-    "logo": "assets/logos/shared/acki-nacki-smile-square.png",
+    "icon": "assets/logos/wallets/acki-nacki-wallet-square.png",
+    "logo": "assets/logos/wallets/acki-nacki-wallet-square.png",
     "description": "Official non-custodial wallet — ZK Login authentication, multisig support, social recovery, NACKL & SHELL token management",
     "contractAddresses": [],
     "metricsSource": "offchain",
     "platforms": ["Android", "iOS", "Web"],
     "features": ["ZK Login", "Non-custodial", "NACKL & SHELL", "Multisig", "Social Recovery"],
     "website": "https://ackinacki.com/wallet"
+  },
+  {
+    "id": "acki-wallet-beta",
+    "name": "Acki Wallet",
+    "icon": "A",
+    "description": "Beta Android self-custody wallet for sending and receiving NACKL, USDC, and SHELL.",
+    "contractAddresses": [],
+    "contractAddressNote": "A wallet client; no single canonical contract address is published for the application.",
+    "metricsSource": "offchain",
+    "platforms": ["Android"],
+    "features": ["Self-custody", "NACKL, USDC, and SHELL", "Android Keystore", "Transaction history"],
+    "website": "https://wallet.acki.live/",
+    "status": "beta"
   }
 ]

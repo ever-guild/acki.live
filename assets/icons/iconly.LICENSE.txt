@@ -1,0 +1,115 @@
+Iconly Pro icons
+================
+
+The glyphs in the adjacent iconly-*.svg sprite and the glyph animations under
+src/app/shared/components/svg-icon/animations/ are taken from Iconly Pro
+(https://iconly.pro), Light style, regular type, and are used under the
+project's Iconly Pro subscription. They are proprietary assets, not open
+source: this notice does not grant any right to reuse, resell or redistribute
+them outside this product. The Iconly Pro licence terms of that subscription
+govern their use.
+
+Changes made for the sprite: every icon is flattened to plain shapes, numbers
+are rounded to three decimals, the source stroke colour is replaced with the
+inherited `currentColor`, and every stroked shape gets `pathLength="1"` so
+the app can redraw its stroke. The geometry of an icon is unchanged.
+
+The symbol of an animated glyph is the first frame of its Iconly animation
+(second list below) with the layer transforms applied to the path
+coordinates and the stroke drawn at the sprite's 1.5 width, so the symbol and
+its animation start from the same picture. Four animated glyphs keep the
+Iconly icon instead, because their animation rests behind a mask or on a
+non-square canvas: coins, eye, globe and send.
+
+Changes made for the animations: expressions, layer effects and editor names
+are removed, numbers are rounded to three decimals, and the app paints the
+shapes with the inherited `currentColor`. Timing and geometry are unchanged.
+
+Sprite glyph -> Iconly icon id
+------------------------------
+
+activity               37837
+box                    13592
+chart-column           386
+check                  801
+circle-alert           808
+circle-check           797
+circle-dollar-sign     58885
+circle-question-mark   824
+clipboard              25501
+clipboard-list         25497
+coins                  58878
+copy                   25505
+corner-down-left       53832
+database               5236
+droplets               60132
+eye                    54917
+file-check-corner      25506
+file-code-corner       6313
+file-down              25508
+file-text              422
+gamepad-2              76685
+gem                    12236
+globe                  10589
+inbox                  57330
+info                   812
+loader-circle          73189
+maximize-2             53717
+message-square         57418
+minimize-2             53699
+minus                  10957
+plus                   10960
+scan-line              427
+send                   429
+trending-down          56409
+trending-up            56411
+triangle-alert         810
+workflow               6349
+x                      802
+
+Sprite glyph -> Iconly animation id
+-----------------------------------
+
+arrow-down             2495
+arrow-down-up          3297
+arrow-left             2498
+arrow-left-right       3292
+arrow-right            2501
+arrow-up               2502
+calendar-days          3134
+chevron-down           3180
+chevron-left           3202
+chevron-right          3279
+chevron-up             3329
+chevrons-up            3163
+clock-3                3080
+coins                  4599
+credit-card            2323
+external-link          1990
+eye                    1165
+flame                  3470
+globe                  4154
+house                  1497
+layout-grid            2282
+lock-keyhole           1155
+log-out                2004
+mail                   2232
+moon                   4271
+network                1619
+pencil                 2824
+pickaxe                2083
+refresh-cw             3227
+rotate-ccw             3226
+scan-search            1345
+search                 1363
+search-x               1340
+send                   4402
+settings-2             2059
+shield-check           1052
+smartphone             3024
+star                   2999
+sun                    4285
+user-round             3983
+users                  3884
+wallet                 2370
+wrench                 2086

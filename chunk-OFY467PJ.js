@@ -1,0 +1,1 @@
+var c={Mvmultifactor:"MV Multifactor",License:"BK License",LicenseBM:"BM License"};function r(e){return c[e]??e.replace(/^AckiNacki/,"").replace(/BlockKeeper/g,"BK").replace(/BlockManager/g,"BM").replace(/\b(BK|BM)(?=[A-Z])/g,"$1 ")}export{r as a};
