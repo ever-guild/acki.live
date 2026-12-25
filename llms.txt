@@ -22,8 +22,6 @@ Use the [full guide](https://acki.live/llms-full.txt) for record links, data sou
 
 ## Project and ecosystem
 
-- [Tools](https://acki.live/tools) — Browse developer resources, mining tools, analytics and community services.
-- [Wallets](https://acki.live/wallets) — Compare supported platforms and wallet features.
 - [Contributing](https://acki.live/contributing) — Learn how to contribute to the open-source explorer.
 - [Source repository](https://github.com/ever-guild/dev.acki.live)
 - [GraphQL API reference](https://github.com/ever-guild/dev.acki.live/blob/develop/docs/specs/graphql.md)
